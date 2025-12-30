@@ -33,7 +33,7 @@ A class is derived from another derived class
 **3. hierarichal inheritance **
 in which multiple child classes can be derived from parent class
 
-**NOte:muliple inheritance not exist in c#**
+**Note:muliple inheritance not exist in c#**
 
 
 ****
